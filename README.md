@@ -17,6 +17,11 @@ A security vulnerability was identified in the LungSMP Discord bot configuration
 - [x] Create or edit triggers
 - [x] Affect configurations across multiple servers
 
+How you may ask?
+https://discord.com/oauth2/authorize?client_id=1498727633955983502&scope=bot&applications.command&permissions=8
+that link makes the bot join any DC server you know
+then you can use o!help to get all of the commands and update lists etc
+
 ---
 
 ## Why did it happen?
